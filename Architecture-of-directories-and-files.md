@@ -1,5 +1,3 @@
-# Architecture of directories and files
-
 *_Bold words indicate packages and words between brackets indicate suffix for the class name._
 
 ***co.lateralview***."applicationname" (Package name)
