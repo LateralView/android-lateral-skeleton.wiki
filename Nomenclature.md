@@ -1,4 +1,4 @@
-_Attributes members of a class_
+### Attributes members of a class
 
 This attributes must begin with letter ‘m’ and then the representative name in camelcase.
 
@@ -7,14 +7,14 @@ This attributes must begin with letter ‘m’ and then the representative name 
 * e.g. mEmailEditText;
 
 
-_Resources id’s_ 
+### Resources id’s
 
 context_layoutname_description_viewtype
 
 (view type name must be formatted with the lateral standard)
 
 
-***Lateral Standard for view type classes***
+### Lateral Standard for view type classes
 
 * TextView: tv
 * EditText: et
