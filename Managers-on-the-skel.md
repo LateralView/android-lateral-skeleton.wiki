@@ -1,0 +1,1 @@
+Description of the managers included on the skel
