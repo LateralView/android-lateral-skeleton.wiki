@@ -16,25 +16,25 @@ ic_name
 
 ### Layout file name
 
-For activities:
+* For activities:
 
-activity_name
+  activity_name
 
-For fragments:
+* For fragments:
 
-fragment_name
+  fragment_name
 
-For list view items:
+* For list view items:
 
-item_name
+  item_name
 
-For layouts that will be included in different files:
+* For layouts that will be included in different files:
 
-layout_name
+  layout_name
 
-For components that will be included in different files:
+* For components that will be included in different files:
 
-component_name
+  component_name
 
 ### Layout component id
 
