@@ -1,0 +1,1 @@
+Recommendations, with links to the repos and libraries (ej. ButterKnife, Dagger, etc)
