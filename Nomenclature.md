@@ -52,7 +52,7 @@ _e.g. ic_star_
 
 context_layoutname_description_viewtype
 
-(view type name must be formatted with the lateral standard attached at the bottom of this page)
+(_viewtype_ name must be formatted with the lateral standard attached at the bottom of this page)
 
 _e.g. activity_login_password_et_
 
