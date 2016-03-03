@@ -4,6 +4,10 @@ This attributes must begin with letter ‘m’ and then the representative name 
 
 _e.g. mEmailEditText_
 
+Static final attributes must be in upper case underscores separated.
+
+_e.g. PARAM_USER_NAME_
+
 ### Drawable file
 
 type_name
