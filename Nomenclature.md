@@ -44,7 +44,7 @@ _e.g. ic_star_
 
 * For components that will be included in different files:
 
-  component_name
+  componentname
 
   _e.g. tool_bar_
 
