@@ -1,3 +1,7 @@
+### Class name
+
+Classes must be CamelCase formatted. For specific package suffixes read the _Architecture of directories_ page 
+
 ### Attributes members of a class
 
 This attributes must begin with letter ‘m’ and then the representative name in camelcase.
