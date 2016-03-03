@@ -14,7 +14,7 @@ _e.g. shape_circle_indicator_unselected.xml_
 
 ic_name
 
-_e.g. ic_start_
+_e.g. ic_star_
 
 ### Layout file name
 
