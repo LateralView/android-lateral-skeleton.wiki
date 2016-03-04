@@ -1,1 +1,18 @@
-Recommendations, with links to the repos and libraries (ej. ButterKnife, Dagger, etc)
+Here we introduce you some libraries that you might find helpful for different situations on the process of building an Android app.
+
+## Butter Knife 
+
+[Butter Knife](http://jakewharton.github.io/butterknife/) it's a library for field and method binding for Android views which uses annotation processing to generate boilerplate code for you. See it on [Github] (https://github.com/JakeWharton/butterknife)
+
+## Dagger 2
+
+Dagger 2 helps us to implement dependency injection in our code. This new version of Dagger is a fork from the version 1, that's now being developed by Google. See it on [Github](https://github.com/google/dagger)
+
+## Good practices
+
+* Please use new material design libraries to maintain compatibility with old devices.
+* Use styles and dimens to build your layouts.
+* Include unit testing on your application, and use dependency injection to make more configurable tests.
+* Every extra functionality on your activities or fragments include it on the Managers or Utils as appropriate. If there's no Manager or Utils that fits your function, be welcome to create a new class and push it to our skel.
+ 
+
