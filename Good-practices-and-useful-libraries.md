@@ -8,9 +8,9 @@ Here we introduce you some libraries that you might find helpful for different s
 
 Dagger 2 helps us to implement dependency injection in our code. This new version of Dagger is a fork from the version 1, that's now being developed by Google. See it on [Github](https://github.com/google/dagger)
 
-## Simple REST Client Handler
+## SimpleRESTClientHandler
 
-Simple REST Client Handler is a library built by [@julianfalcionelli](https://github.com/julianfalcionelli) that let us make simple request to a REST API using Volley and Gson to parse responses to your models. See it on [Github](https://github.com/julianfalcionelli/SimpleRESTClientHandler)
+SimpleRESTClientHandler is a library built by [@julianfalcionelli](https://github.com/julianfalcionelli) that let us make simple request to a REST API using Volley and Gson to parse responses to your models. See it on [Github](https://github.com/julianfalcionelli/SimpleRESTClientHandler)
 
 ## Good practices
 
