@@ -1,6 +1,6 @@
 ### Class name
 
-Classes must be CamelCase formatted. For specific package suffixes read the [Architecture of directories](https://github.com/LateralView/android-lateral-skeleton/wiki/Architecture-of-directories) page 
+Classes must be CamelCase formatted. For specific package suffixes read the [Architecture of directories](https://github.com/LateralView/android-lateral-skeleton/wiki/Architecture-of-directories) page. 
 
 ### Attributes members of a class
 
