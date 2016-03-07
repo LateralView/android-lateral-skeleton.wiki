@@ -1,4 +1,4 @@
-Here's a list of the libraries that are included on the skel:
+Here's a list of the libraries that are included on the skel. We encourage you to also include on your project the suggested libraries on the [Good practices and useful libraries](https://github.com/LateralView/android-lateral-skeleton/wiki/Good-practices-and-useful-libraries) page.
 
 ## Android Support Recyclerview v7
 
@@ -29,4 +29,3 @@ This framework provides testable behaviour by intercepting calls to Android clas
 ### Shadows support v4
 
 Shadow support for Android v4 componentes.
-
