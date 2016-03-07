@@ -14,5 +14,6 @@ Dagger 2 helps us to implement dependency injection in our code. This new versio
 * Use styles and dimens to build your layouts.
 * Include unit testing on your application, and use dependency injection to make more configurable tests.
 * Every extra functionality on your activities or fragments include it on the Managers or Utils as appropriate. If there's no Manager or Utils that fits your function, be welcome to create a new class and push it to our skel.
+* Place your app launcher icons on the mipmap folders, and the rest of the assets on the drawable folders.
  
 
