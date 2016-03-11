@@ -12,7 +12,7 @@
 
   - ***model***
     
-    Classes from the application domain (Busineess Objects).
+    Classes from the application domain (Business Objects).
   - ***dto***
 
     Data Transfer Objects used to adapt domain classes (Busineess Objects) to a particular problem.
