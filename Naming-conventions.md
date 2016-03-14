@@ -110,3 +110,5 @@ _e.g. FacebookButton_
 * RelativeLayout: rl
 * LinearLayout: ll
 * GridLayout: gl
+* ScrollView: sv
+* NestedScrollView: nsv
