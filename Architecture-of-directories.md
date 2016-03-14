@@ -15,7 +15,7 @@
     Classes from the application domain (Business Objects).
   - ***dto***
 
-    Data Transfer Objects used to adapt domain classes (Busineess Objects) to a particular problem.
+    Data Transfer Objects used to adapt domain classes (Business Objects) to a particular problem.
   - ***manager*** [Manager]
 
     Managers that are going to be used inside the application to keep static variables in memory during the application's life cycle.
