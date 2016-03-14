@@ -30,7 +30,7 @@ On the infrastructure managers you can find:
 
   Lets you enqueue process and execute them when necessary.
 
-## Utils
+## UI Utils
 
 On the ui utils you can find:
 
