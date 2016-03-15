@@ -27,7 +27,6 @@ _Start testing_
    testCompile 'org.mockito:mockito-core:1.10.19'
    testCompile 'org.robolectric:robolectric:3.0-rc2'
    testCompile 'org.robolectric:shadows-support-v4:3.0'
-   testCompile 'org.robolectric:shadows-httpclient:3.0'
    ```
 
    (Check on latest versions for better support on new Android SDK) 
