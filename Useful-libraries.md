@@ -17,7 +17,7 @@ We recommend to use Glide or Fresco for image loading and caching.
 [Glide] (https://github.com/bumptech/glide) requires less work than [Fresco] (http://frescolib.org/docs/index.html#_), but this latter is more performant.
 
 ## Other useful libraries
-- [Calligraphy] (https://github.com/chrisjenx/Calligraphy) Simple implementation to use custom fonts on your project.
-- [AndroidSwipeLayout] (https://github.com/daimajia/AndroidSwipeLayout) Easy way to implments android swipe gestures on layouts.
+- [Calligraphy] (https://github.com/chrisjenx/Calligraphy): Simple implementation to use custom fonts on your project.
+- [AndroidSwipeLayout] (https://github.com/daimajia/AndroidSwipeLayout): Easy way to implments android swipe gestures on layouts.
  
 
