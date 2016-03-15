@@ -1,6 +1,6 @@
 ## Good practices
 
-* Please use new material design libraries to maintain compatibility with old devices.
+* Please use new material design libraries to maintain compatibility with v21 pre-devices.
 * Use styles and dimens to build your layouts.
 * Include unit testing on your application, and use dependency injection to make more configurable tests.
 * Every extra functionality on your activities or fragments include it on the Managers or Utils as appropriate. If there's no Manager or Utils that fits your function, be welcome to create a new class and push it to our skel.
