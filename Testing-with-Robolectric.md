@@ -1,4 +1,4 @@
-## Something about testing
+## Something about TDD
 
 Test-driven development is an iterative process of writing automated tests that define a feature before development, writing code to pass the tests, and finally refactoring the code to meet project architecture standards. Specifically, proper TDD is essential when you consider a platform such as Android, a fragmented and relatively test-hostile environment.
 
