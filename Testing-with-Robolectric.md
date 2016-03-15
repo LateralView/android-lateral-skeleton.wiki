@@ -38,3 +38,6 @@ _Note for Linux or Mac users_
 
 If you are on Linux or on a Mac, you will probably need to configure the default JUnit test runner configuration in order to work around a bug where Android Studio does not set the working directory to the module being tested. This can be accomplished by editing the run configurations, Defaults -> JUnit and changing the working directory value to $MODULE_DIR$.
 
+_Creating a test_
+
+To start writing tests here’s a reference to the [Writing Your First Test](http://robolectric.org/writing-a-test/) page on Robolectric. Also you can see our full project on [github](https://github.com/LateralView/android-lateralview-tdd) about Android TDD, with more examples!  
