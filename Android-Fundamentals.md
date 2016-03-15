@@ -21,7 +21,7 @@ An intent is an abstract description of an operation to be performed. It can be 
 
 Also you can use an intent to communicate with other applications or system services (like twitter, facebook, simple text messages).
 
-## How i should handle tasks that needs lot of work?
+## How should i handle tasks that need lot of work?
 
 By default, all components of the same application run in the same process and thread (called the "main" thread). When your app performs intensive work in response to user interaction (network access or database queries), this single thread model can yield poor performance unless you implement your application properly. When the thread is blocked, no events can be dispatched, including drawing events. From the user's perspective, the application appears to hang. Thus, there are simply two rules to Android's single thread model:
 
