@@ -40,3 +40,5 @@ If you are on Linux or on a Mac, you will probably need to configure the default
 _Creating a test_
 
 To start writing tests here’s a reference to the [Writing Your First Test](http://robolectric.org/writing-a-test/) page on Robolectric. Also you can enjoy our full project on [github](https://github.com/LateralView/android-lateralview-tdd) about Android TDD, with more examples!  
+
+To check wich major changes have been applied to new Robolectric version, please visit [Robolectric wiki](https://github.com/robolectric/robolectric/wiki/2.4-to-3.0-Upgrade-Guide).
