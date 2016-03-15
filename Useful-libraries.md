@@ -4,6 +4,10 @@ Here we introduce you some libraries that you might find helpful for different s
 
 [Butter Knife](http://jakewharton.github.io/butterknife/) it's a library for field and method binding for Android views which uses annotation processing to generate boilerplate code for you. See it on [Github] (https://github.com/JakeWharton/butterknife)
 
+## Robolectric
+
+[Robolectric](http://robolectric.org/) provides testable behaviour by intercepting calls to Android classes through “shadow classes” and mocking part of the Android framework (contained in the android.jar file). Check our [page](https://github.com/LateralView/android-lateral-skeleton/wiki/Testing-with-Robolectric) on the wiki about testing with Robolectric for more info. Also you can check [this](https://medium.com/lateral-view/android-testing-the-quest-for-the-bugless-app-f5f1900bc5cc#.z2gb9f8cm) useful medium article written by [@joaquinlateral](https://github.com/joaquinlateral).
+
 ## Dagger 2
 
 Dagger 2 helps us to implement dependency injection in our code. This new version of Dagger is a fork from the version 1, that's now being developed by Google. See it on [Github](https://github.com/google/dagger)
