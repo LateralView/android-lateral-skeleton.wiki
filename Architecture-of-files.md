@@ -25,7 +25,7 @@ As an example, here's a simple string file:
 
 ## Activities and fragments files
 
-For these files we define the following order:
+For these files please follow this structure:
 
 _Atributes_
 
