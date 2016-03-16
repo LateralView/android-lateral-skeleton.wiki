@@ -1,4 +1,4 @@
-### String, dimen and style files
+## String, dimen and style files
 
 This files must be structured in groups of elements divided by their context. This means that in a first group or block we will add items of a specific activity or fragment, and then we will create another block for the next activities or fragments that we create.
 
@@ -22,3 +22,27 @@ As an example, here's a simple string file:
 <string name="sign_in_progress_dialog_text">Esto tomará solo unos segundos…</string>
 <string name="sign_in_error_message">No pudimos registrarte, por favor intenta nuevamente.</string>
 ```
+
+## Activities and fragments files
+
+For these files we define the following order:
+
+_Atributes_
+
+* Static and final.
+* Data structure. (e.g. ListView, ArrayList, HashMap, Array)
+* UI variables following the order that they have in the layout. 
+* Other.
+
+_Methods_
+
+* Constructor
+* Lifecycle (e.g. onCreate(), onStart(), onResume())
+* UI events (e.g. onClick())
+* Public methods
+* Protected methods
+* Private methods
+* Callbacks
+* System events (e.g. onSaveInstanceState(), onBackPressed())
+
+It's important to mention that on every case we have to respect the order public, protected, private.
