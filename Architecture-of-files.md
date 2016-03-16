@@ -45,4 +45,4 @@ _Methods_
 * Callbacks
 * System events (e.g. onSaveInstanceState(), onBackPressed())
 
-It's important to mention that on every case we have to respect the order public, protected, private.
+It's important that on every case we have to respect the order public, protected, private.
