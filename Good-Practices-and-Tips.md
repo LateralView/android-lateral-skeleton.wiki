@@ -26,7 +26,7 @@
 
 * Treat dimens.xml like colors.xml.
 
-  ```
+  ```xml
   <resources>
 
     <!-- font sizes -->
