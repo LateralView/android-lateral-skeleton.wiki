@@ -15,10 +15,10 @@
     Classes from the application domain (Business Objects).
   - ***dto***
 
-    DTO's are used as a model for specific situations where the business model doesn't fit to solve that.
+    DTO's are used as a model for specific situations where the business model doesn't fit to solve this.
   - ***manager*** [Manager]
 
-    Managers that are going to be used inside the application to keep static variables in memory during the application's life cycle.
+    This Managers keep variables (related to bussines logic) in memory during the application's life cycle to have centralized information for quick access. Nevertheless, this variables could be lost before the app is killed due to the GC.
 
 * ***infrastructure***
 
