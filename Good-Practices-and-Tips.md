@@ -19,6 +19,8 @@
   }
   ```
 
+* Prefer Maven dependency resolution instead of importing jar files.
+
 ## Tips
 
 * [Android Performance Tips](http://developer.android.com/intl/es/training/articles/perf-tips.html)
