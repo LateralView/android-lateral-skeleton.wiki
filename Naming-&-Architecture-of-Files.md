@@ -115,7 +115,9 @@ _e.g. FacebookButton_
 * ScrollView: sv
 * NestedScrollView: nsv
 
-## Activities and fragments files
+## Architecture of Files
+
+### Activities and fragments files
 
 For these files please follow this structure:
 
@@ -139,7 +141,7 @@ _Methods_
 
 It's important that on every case we have to respect the order public, protected, private.
 
-## Resources files (String, dimen and style)
+### Resources files (String, dimen and style)
 
 This files must be structured in groups of elements divided by their context. This means that in a first group or block we will add items of a specific activity or fragment, and then we will create another block for the next activities or fragments that we create.
 
